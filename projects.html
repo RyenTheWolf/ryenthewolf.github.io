@@ -1,0 +1,100 @@
+<html>
+	<title>Ryen The Wolf's Portfolio</title>
+	<head>
+		<link rel="stylesheet" href="style.css">
+		<h1>Ryen The Wolf's Portfolio</h1>
+	</head>
+	<nav>
+					<!-- Buttons to other links/pages -->
+		<div class="navigation">
+			<a href="index.html" class="toplinks">Main Page</a>
+			<a href="https://ryenthewolf.itch.io/"class="toplinks">itch.io</a>
+			
+			<br>
+			<br>
+			<br>
+			<a href="#Uchronie"class="toplinks">Echoes of the Temple</a>
+			<a href="#WolfWithTheWizzHands"class="toplinks">Wolf With The Wizz Hands</a>
+			<a href="#BloodyIce"class="toplinks">Bloody Ice</a>
+			<a href="#PersonalProject"class="toplinks">Personal Project</a>
+		</div>
+	</nav>
+	<body>
+					<!-- Echoes of the Temple -->
+		<div class="bodyContent" id="Uchronie">
+			<h2>Echoes of the Temple</h2>
+			<p>
+				Echoes of the Temple is a puzzle game set in a mysterious temple, which bends reality and time to assert it's will on the main character.
+				On this project I was a general programmer, making easier things so that the other programmer can focus on other stuff.
+				I also worked on the UI to help relieve the work load of the UI/UX designer.
+			</p>
+			<img src="content\Uchronie1.png" width="600px">
+			<p>
+				This picture shows a checkpoint and some triggerable torches behind. The torches activate when the player uses a brazier shown on the right, they are delayed for dramatic effect.
+				The brazier save the coordinates as a checkpoint.
+			</p>
+			<img src="content\Uchronie2.png" width="600px">
+			<p>
+				This picture shows a transparent wall which I helped making, the wall switches state when the spore mask is on the player.
+			</p>
+			<img src="content\Uchronie3.png" width="600px">
+			<p>
+				This picture shows the UI of the note book that I made functional, when the player picks up a page the notebook widget opens up.
+				Then the player can flip through all the pages he obtained, with the pages not obtained being unable to be seened.
+			</p>
+		</div>
+						<!-- Wolf with the Wizz Hands -->
+		<div class="bodyContent" id="WolfWithTheWizzHands">
+			<img src="content\Logo0.png" width="600px">
+			<p>
+				Wolf With The Wizz Hands is a group project from LaSalle Conallege in Montréal, made for a Game Jam by the team Shadow Wizard Money Gang on Unreal Engine 5.4.4.
+				For most of us it was our first view in making a video game, so it goes without saying that it's a student project.
+				I was in charge of programing the game using UE5's Blueprints system and I also helped with some UI elements.
+			</p>
+			<h2>In this section I wish to show lightly the moving loop of the main character and how I made all the spaces appear.</h2>
+			<video width="600px" controls>
+				<source src="content\Walking_Loop.mp4" type="video/mp4">
+			</video>
+			<p>
+				1 - The player presses a key which rolls a random number between 1 and 6, then the AI makes the player advances to the next point on a spline.
+				2 - The player can choose which path he wishes to go through.
+				3 - When the player stops it makes a trace to see what physical material he stands on.
+			</p>
+			<br>
+			<h2>I will also cover loosely the battle system of our game in which I coded the enemies, the basic combat (rock, paper, scissors) and the stats.  I also helped in getting the UI with my code.</h2>
+			<video width="600px" controls>
+				<source src="content\Combat.mp4" type="video/mp4">
+			</video>
+			<p>
+				1 - When the player lands on a combat space, the combat sequence starts. An ennemy is spawned from a pool of ennemies and the stats are entered in the Blueprint.
+				2 - The combat follows the standard rules of Rock, Paper, Scissors. The player loses life if he fails and gameplay resumes when he succeeds.
+			</p>
+		</div>
+						<!-- Bloody Ice -->
+		<div class="bodyContent" id="BloodyIce">
+			<img src="content\Bloody_Ice_Temp2.png" width="500px">
+			<p>
+				Bloody Ice is a satirical violent prison hockey video game.
+				<br>
+				Here will be a link: <a href="https://docs.google.com/presentation/d/12mIqhKF5iT4ZzQB15J9vsZMBYhATzZP5IP_ENk7YEv4/edit?usp=sharing">Here</a> Contents of the Google Slides is in French
+			</p>
+		</div>
+						<!-- Untitled Project -->
+		<div class="bodyContent" id="PersonalProject">
+			<h2>Personal Project : FNAF Fan project in UE5</h2>
+			<p>
+				As a personal project I have given myself the challenge to make a FNAF fan game. 
+				<br>
+				/!\ This is only a prototype /!\
+				<br>
+				Here's some gameplay of what I've accomplished, not much but somewhat functional.
+			</p>
+			<video width="400px" controls>
+				<source src="content\Personal_Project.mp4" type="video/mp4">
+			</video>
+		</div>
+		
+	</body>
+	<foot>
+	</foot>
+</html>
