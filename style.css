@@ -25,7 +25,8 @@ h1 {
 }
 
 .navigation {
-	margin: 20px;
+	margin: 10px;
+	z-index: 9999;
 }
 
 .toplinks {
